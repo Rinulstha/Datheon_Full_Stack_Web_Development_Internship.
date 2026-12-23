@@ -1,0 +1,61 @@
+
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --color-accent: #8b5cf6;
+}
+
+:root {
+  font-family: "Inter", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: #8b5cf6;
+  color: white;
+}
+
+.dark body {
+  background: #09090b;
+  color: #fafafa;
+}
+
+body {
+  background: #fafafa;
+  color: #18181b;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.container-custom {
+  width: min(1120px, calc(100% - 40px));
+  margin-inline: auto;
+}
+
+.section-padding {
+  padding-block: 100px;
+}
+
+@media (max-width: 640px) {
+  .section-padding {
+    padding-block: 70px;
+  }
+}
